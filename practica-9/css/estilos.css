@@ -1,0 +1,29 @@
+/* 2 estilos utilizando selectores de identificador, 
+#6db966
+*/
+
+body {
+  font-family: "Lexend", Geneva, Verdana, sans-serif;
+}
+
+a {
+  color: #2b8a3e;
+  font-size: 12px;
+}
+
+h1 {
+  text-align: center;
+}
+
+#invitados {
+  font-size: 12px;
+}
+
+.titulos {
+  color: #6db966;
+}
+.mini {
+  font-weight: bold;
+  text-decoration: underline;
+  color: #6db966;
+}

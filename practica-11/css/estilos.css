@@ -1,0 +1,135 @@
+/* 
+COLORES P1: #2B151A, #A41714, #535E6D, #C6993B, #C6A88B, #F8F8F8 
+COLORES P2: #381828, #262153, #5D2F2E, #AB331E, #4F6C78, #CCACAB
+
+VALIDADOR DICE SHAPE-OUTSIDE NO EXISTE PERO FUNCIONA
+
+*/
+body {
+  margin-top: 110px;
+  background-image: url("../img/eeaao_banner_b.jpg");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  font-family: "Lato", sans-serif;
+  color: #381828;
+}
+
+header {
+  font-family: "Rubik Mono One", sans-serif;
+  color: #ccacab;
+  padding: 5px;
+  padding-left: 20px;
+  background-color: #381828;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  transition: color 0.3s ease;
+}
+
+header:hover {
+  color: #ab331e;
+}
+
+header p {
+  margin-top: 0;
+  padding-bottom: 10px;
+  font-size: 10px;
+}
+
+main {
+  background-color: #ccacab;
+  margin: 15px auto;
+  border-radius: 5px;
+  padding: 2%;
+  width: 100%;
+  height: 100%;
+  max-width: fit-content;
+  position: relative;
+}
+
+main img {
+  float: right;
+  shape-outside: url(eeaao_mono.jpg);
+  transition: opacity 0.3s ease-in;
+}
+
+main img:hover {
+  opacity: 80%;
+}
+
+footer {
+  background-color: #381828;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 15px;
+  transition: height 0.3s ease;
+  color: #ccacab;
+  padding-left: 15px;
+}
+
+footer:hover {
+  height: 50px;
+}
+
+main a {
+  text-decoration: none;
+  color: #381828;
+  transition: color 0.1s ease;
+  font-weight: bold;
+}
+
+main a:hover {
+  color: #ab331e;
+  text-decoration: underline;
+}
+
+h1 {
+  margin-bottom: 0;
+}
+
+h2 {
+  font-family: "Rubik Mono One", sans-serif;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav ul li {
+  display: inline-block;
+  padding: 1%;
+  border-radius: 3px;
+  text-align: center;
+  transition: transform 0.1s ease;
+  background-color: #ccacab;
+}
+
+nav ul li:hover {
+  transform: scale(1.1);
+  background-color: #381828;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #381828;
+  font-family: "Rubik Mono One", sans-serif;
+}
+
+nav ul li a:hover {
+  color: #ccacab;
+}
+
+.trailer {
+  float: left;
+  margin: 0 20px 5px 0;
+}
+
+#necronimo {
+  font-size: 8px;
+}

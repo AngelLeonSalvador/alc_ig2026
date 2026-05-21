@@ -1,0 +1,114 @@
+/* DECLARACIÓN DE USO DE IA: se utilizó ChatGPT (OpenAI, basado en el modelo GPT-5.3) como herramienta de asistencia. Su uso incluyó la generación de la hoja de estilo y revisión general de contenidos. Todo el material fue posteriormente revisado y adaptado por el autor. */
+
+/* RESET BÁSICO */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* TIPOGRAFÍA GENERAL */
+body {
+  font-family: "Lexend", sans-serif;
+  background: linear-gradient(135deg, #1e1e2f, #2b2b45);
+  color: #f5f5f5;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* TÍTULO PRINCIPAL */
+h1.titulos {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #ffd369;
+  letter-spacing: 2px;
+}
+
+/* SUBTÍTULOS */
+.titulos {
+  margin-top: 30px;
+  margin-bottom: 10px;
+  color: #00adb5;
+}
+
+/* MENÚ */
+ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+ul li {
+  background: #393e46;
+  padding: 8px 15px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+ul li:hover {
+  background: #00adb5;
+}
+
+ul li a {
+  color: #eeeeee;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+/* PÁRRAFOS */
+p {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+}
+
+/* TEXTO MINI (etiquetas tipo temporada o subtítulo) */
+.mini {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: #ffd369;
+  margin-bottom: 5px;
+}
+
+/* IMÁGENES */
+img {
+  display: block;
+  max-width: 100%;
+  margin: 20px auto;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+}
+
+/* LISTAS DE REPARTO */
+#invitados {
+  columns: 2;
+  gap: 20px;
+}
+
+/* IFRAME (VIDEO) */
+iframe {
+  display: block;
+  margin: 20px auto;
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  ul {
+    flex-direction: column;
+  }
+
+  #invitados {
+    columns: 1;
+  }
+
+  h1.titulos {
+    font-size: 2rem;
+  }
+}
